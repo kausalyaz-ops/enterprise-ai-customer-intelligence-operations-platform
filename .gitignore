@@ -1,0 +1,23 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+approved-drafts/
+business_agent.sqlite3
+business_agent.sqlite3-shm
+business_agent.sqlite3-wal
+
+# Local data, generated artifacts, and model files are not part of the public source repo.
+/*.csv
+/archive*.zip
+/data/
+/documents/
+/reports/
+/evaluation/*.csv
+*.sqlite3*
+*.db
+*.safetensors
+*.pt
+*.pth
+*.ckpt
