@@ -48,7 +48,9 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements-dev.txt
 Copy-Item .env.example .env
-# Edit .env and set API_KEY to a long, unique secret.
+# Generate a project API key:
+python -c "import secrets; print(secrets.token_urlsafe(32))"
+# Paste the output as API_KEY=... in .env.
 streamlit run app.py
 ```
 
